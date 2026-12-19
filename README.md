@@ -11,6 +11,7 @@
 <br/><br/>
 
 <!-- LIVE PRODUCT LINKS -->
+<a href="https://dharaksh-kataria-site.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-dharaksh--kataria--site.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.srmedu.in/"><img src="https://img.shields.io/badge/SRM_Smart_Study_Hub-srmedu.in-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SRM Smart Study Hub" /></a>
 <a href="https://oops-mastery.netlify.app/"><img src="https://img.shields.io/badge/OODP_Mastery-Live_Platform-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="OODP Mastery" /></a>
 <a href="https://projectmatch-phi.vercel.app/"><img src="https://img.shields.io/badge/ProjectMatch-Live_Demo-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="ProjectMatch" /></a>
